@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<!-- saved from url=(0053)file:///Users/melchiorsorg/Downloads/offer-paper.html -->
+<html lang="de"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedIn Content Partnership – Angebot für Benjamin</title>
+    <link href="./Angebot für Benjamin_files/css2" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: #f5f5f5;
+            color: #1a1a1a;
+            line-height: 1.6;
+            font-size: 11pt;
+        }
+        
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 20mm 25mm;
+            margin: 20px auto;
+            background: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        
+        @media print {
+            body { background: white; }
+            .page { 
+                margin: 0; 
+                box-shadow: none;
+                page-break-after: always;
+            }
+        }
+        
+        /* Header */
+        .header {
+            margin-bottom: 8mm;
+            padding-bottom: 6mm;
+            border-bottom: 1px solid #e5e5e5;
+        }
+        
+        .header h1 {
+            font-size: 22pt;
+            font-weight: 600;
+            color: #0a0a0a;
+            margin-bottom: 2mm;
+        }
+        
+        .header .subtitle {
+            font-size: 10pt;
+            color: #666;
+            font-weight: 400;
+        }
+        
+        .header .client {
+            font-size: 11pt;
+            color: #333;
+            margin-top: 4mm;
+        }
+        
+        /* Focus Box */
+        .focus-box {
+            background: #fafafa;
+            border-left: 3px solid #10b981;
+            padding: 4mm 5mm;
+            margin-bottom: 8mm;
+            font-size: 10pt;
+            color: #444;
+        }
+        
+        /* Sections */
+        .section {
+            margin-bottom: 7mm;
+        }
+        
+        .section-title {
+            font-size: 13pt;
+            font-weight: 600;
+            color: #0a0a0a;
+            margin-bottom: 4mm;
+            padding-bottom: 2mm;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .section-number {
+            color: #10b981;
+            font-weight: 600;
+        }
+        
+        .subsection-title {
+            font-size: 11pt;
+            font-weight: 600;
+            color: #222;
+            margin-bottom: 2mm;
+            margin-top: 4mm;
+        }
+        
+        .section p {
+            margin-bottom: 2mm;
+            color: #333;
+        }
+        
+        .section ul {
+            margin-left: 5mm;
+            margin-bottom: 3mm;
+        }
+        
+        .section li {
+            margin-bottom: 1.5mm;
+            color: #444;
+        }
+        
+        /* Pricing */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4mm;
+            margin-bottom: 5mm;
+        }
+        
+        .pricing-box {
+            background: #fafafa;
+            padding: 4mm;
+            border-radius: 2mm;
+        }
+        
+        .pricing-box h4 {
+            font-size: 9pt;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 2mm;
+        }
+        
+        .pricing-item {
+            display: flex;
+            justify-content: space-between;
+            font-size: 10pt;
+            margin-bottom: 1mm;
+            color: #333;
+        }
+        
+        .pricing-highlight {
+            background: #ecfdf5;
+            border: 1px solid #10b981;
+            padding: 5mm;
+            border-radius: 2mm;
+            margin-bottom: 4mm;
+        }
+        
+        .pricing-highlight h4 {
+            font-size: 10pt;
+            color: #059669;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 3mm;
+            text-align: center;
+        }
+        
+        .pricing-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4mm;
+        }
+        
+        .pricing-option {
+            text-align: center;
+            padding: 3mm;
+            background: white;
+            border-radius: 2mm;
+        }
+        
+        .pricing-option .label {
+            font-size: 9pt;
+            color: #666;
+            margin-bottom: 1mm;
+        }
+        
+        .pricing-option .price {
+            font-size: 16pt;
+            font-weight: 600;
+            color: #0a0a0a;
+        }
+        
+        .pricing-option .old-price {
+            font-size: 9pt;
+            color: #999;
+            text-decoration: line-through;
+        }
+        
+        /* Timeline */
+        .timeline {
+            margin-bottom: 4mm;
+        }
+        
+        .timeline-item {
+            display: flex;
+            gap: 3mm;
+            margin-bottom: 3mm;
+        }
+        
+        .timeline-marker {
+            width: 6mm;
+            height: 6mm;
+            background: #10b981;
+            border-radius: 50%;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 8pt;
+            font-weight: 600;
+        }
+        
+        .timeline-content h4 {
+            font-size: 10pt;
+            font-weight: 600;
+            color: #222;
+            margin-bottom: 1mm;
+        }
+        
+        .timeline-content p, .timeline-content li {
+            font-size: 9pt;
+            color: #555;
+        }
+        
+        /* Footer */
+        .footer {
+            margin-top: 8mm;
+            padding-top: 5mm;
+            border-top: 1px solid #e5e5e5;
+            font-size: 9pt;
+            color: #888;
+            text-align: center;
+        }
+        
+        /* Page 2 */
+        .page-break {
+            page-break-before: always;
+        }
+        
+        /* Input Section */
+        .input-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4mm;
+        }
+        
+        .input-box {
+            background: #fafafa;
+            padding: 4mm;
+            border-radius: 2mm;
+        }
+        
+        .input-box h4 {
+            font-size: 10pt;
+            font-weight: 600;
+            color: #222;
+            margin-bottom: 2mm;
+        }
+        
+        .input-box li {
+            font-size: 9pt;
+            color: #555;
+            margin-bottom: 1mm;
+        }
+        
+        /* Beta Badge */
+        .beta-badge {
+            display: inline-block;
+            background: #ecfdf5;
+            color: #059669;
+            font-size: 8pt;
+            padding: 1mm 2mm;
+            border-radius: 1mm;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+    </style>
+</head>
+<body style="overscroll-behavior-x: auto;">
+    <!-- Page 1 -->
+    <div class="page">
+        <div class="header">
+            <h1>LinkedIn Content Partnership</h1>
+            <p class="subtitle">Angebot für Done-for-You Content</p>
+            <p class="client">Für Benjamin</p>
+        </div>
+        
+        <div class="focus-box">
+            <strong>Fokus:</strong> Leadgenerierung über LinkedIn – mit Content, der Reichweite bringt und gleichzeitig die richtigen Signale setzt, damit potenzielle Kunden auf dich aufmerksam werden.
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Was du bekommst</h2>
+            
+            <h3 class="subsection-title"><span class="section-number">1)</span> Profil Setup – Social Ads klar positioniert</h3>
+            <p style="margin-bottom: 2mm; color: #666; font-size: 10pt;">Ziel: Profil als Landingpage, damit neue Besucher sofort verstehen, wofür du stehst und warum sie mit dir arbeiten sollten.</p>
+            <ul>
+                <li>Headline und About neu schärfen, klarer Fokus auf Social Ads</li>
+                <li>Fokus-Sektion aufräumen, klare Reihenfolge, klare CTA</li>
+                <li>Profilstruktur so, dass sie zu deinem Creator-Stil passt – nicht nach Agency wirkt</li>
+                <li>Basis-Setup für Asset-Platzierung im Profil, damit später Distribution und Tracking sauber funktionieren</li>
+            </ul>
+            
+            <h3 class="subsection-title"><span class="section-number">2)</span> Content Done for You</h3>
+            <p style="margin-bottom: 2mm; color: #666; font-size: 10pt;">Ich übernehme die komplette Content-Produktion – upload-ready.</p>
+            <ul>
+                <li>Content-Strategie und Leitplanken, damit die Posts wie ein System wirken</li>
+                <li>Themenplanung und Redaktionsplanung, abgestimmt auf Reichweite + Expertise</li>
+                <li>Schreiben der Posts inkl. Hook, Struktur, Storytelling, Feinschliff</li>
+                <li>Bildideen pro Post – Bild und Text als Einheit gedacht</li>
+                <li>Notion Workflow: Input → Entwurf → Freigabe → Veröffentlichung → Analyse</li>
+                <li>Anpassung der Content Direction in 2–4 Wochen Blöcken, je nach Kapazität und Performance</li>
+            </ul>
+            
+            <h3 class="subsection-title"><span class="section-number">3)</span> Beta Layer <span class="beta-badge">Optional · Kostenlos</span></h3>
+            <p style="margin-bottom: 2mm; color: #666; font-size: 10pt;">Wir testen Zusatzhebel, die deine Reichweite in konkrete Leads übersetzen.</p>
+            <ul>
+                <li>Mind. 1 Lead Magnet Setup als Beta – wir nutzen bestehende Assets oder bauen einen neuen nur wenn logisch</li>
+                <li>Tracking Light: Wer taucht wiederholt auf, welche Themen triggern, welche Rollen reagieren</li>
+                <li>Conversation Layer: Einfache DM-Anstöße und Follow-ups, ohne Sales-Gelaber</li>
+            </ul>
+            <p style="font-size: 9pt; color: #666; margin-top: 2mm;">→ Ergebnis ist nicht "wir versprechen X Leads" – Ergebnis ist eine saubere Liste mit warmen Signalen und ein klarer Next Move.</p>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">So läuft die Zusammenarbeit ab</h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">1</div>
+                    <div class="timeline-content">
+                        <h4>Start · Woche 1</h4>
+                        <p>Onboarding + Profil Setup</p>
+                        <ul style="margin-left: 4mm; margin-top: 1mm;">
+                            <li>Kurzer Onboarding Call</li>
+                            <li>Profil Audit und Umsetzung</li>
+                            <li>Content Direction für ersten Block definieren</li>
+                            <li>Asset für Lead Magnet Beta auswählen</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker">2</div>
+                    <div class="timeline-content">
+                        <h4>Content Block · alle 2–4 Wochen</h4>
+                        <p>Planung → Produktion → Freigabe</p>
+                        <ul style="margin-left: 4mm; margin-top: 1mm;">
+                            <li>Ich plane die Themen für den Block</li>
+                            <li>Ich schreibe die Posts komplett aus</li>
+                            <li>Du gibst Freigabe im klaren Fenster</li>
+                            <li>Optional: Auto-Go Regel, nur wenn du das willst</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker">3</div>
+                    <div class="timeline-content">
+                        <h4>Analyse &amp; Iteration</h4>
+                        <p>Was funktioniert, wird verstärkt</p>
+                        <ul style="margin-left: 4mm; margin-top: 1mm;">
+                            <li>Prüfen, welche Posts Reichweite und welche Lead-Signale liefern</li>
+                            <li>Mischung anpassen, ohne dein Profil in eine Richtung zu zwingen</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            Melchior · LinkedIn Content Partnership · Seite 1/2
+        </div>
+    </div>
+    
+    <!-- Page 2 -->
+    <div class="page page-break">
+        <div class="header" style="margin-bottom: 6mm; padding-bottom: 4mm;">
+            <h1 style="font-size: 18pt;">Investment &amp; Ablauf</h1>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Was ich von dir brauche</h2>
+            <p style="margin-bottom: 3mm; color: #666;">Im ersten Monat etwas mehr Input, danach fast nichts.</p>
+            
+            <div class="input-grid">
+                <div class="input-box">
+                    <h4>Monat 1 · Input-Phase</h4>
+                    <ul>
+                        <li>Kurze Antworten zu Positionierung, Ton, No-Gos</li>
+                        <li>Insta-Account als Stil-Referenz</li>
+                        <li>Drive-Link mit vorhandenen Bildern</li>
+                        <li>Bei neuen Bildideen: kurz Foto machen</li>
+                    </ul>
+                </div>
+                <div class="input-box">
+                    <h4>Ab Monat 2 · Autopilot</h4>
+                    <ul>
+                        <li>Ich wähle Themen selbstständig</li>
+                        <li>Posts kommen in Notion zur Freigabe</li>
+                        <li>Dein Aufwand: nur noch Freigabe</li>
+                        <li>Bilder: max. 5 Min bei neuen Ideen</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <p style="font-size: 9pt; color: #666; margin-top: 3mm;"><strong>Kommunikation:</strong> Mind. 1 Call pro Monat + WhatsApp für kurze Abstimmungen</p>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Pricing · 3 Monate</h2>
+            
+            <div class="pricing-grid">
+                <div class="pricing-box">
+                    <h4>Fixkosten · 550 €/Monat</h4>
+                    <div class="pricing-item"><span>Content Strategie &amp; Struktur</span><span>250 €</span></div>
+                    <div class="pricing-item"><span>Themenfindung &amp; Analyse</span><span>200 €</span></div>
+                    <div class="pricing-item"><span>Projektmanagement &amp; Betreuung</span><span>100 €</span></div>
+                </div>
+                <div class="pricing-box">
+                    <h4>Produktion (Schreiben)</h4>
+                    <div class="pricing-item"><span>2 Posts/Woche</span><span>+300 €</span></div>
+                    <div class="pricing-item"><span>3 Posts/Woche</span><span>+450 €</span></div>
+                </div>
+            </div>
+            
+            <div class="pricing-highlight">
+                <h4>Gesamtpreis · 3 Monate</h4>
+                <div class="pricing-options">
+                    <div class="pricing-option">
+                        <p class="label">2 Posts/Woche</p>
+                        <p class="price">2.550 €</p>
+                        <p style="font-size: 8pt; color: #666;">850 €/Monat</p>
+                    </div>
+                    <div class="pricing-option">
+                        <p class="label">3 Posts/Woche</p>
+                        <p class="price">3.000 €</p>
+                        <p style="font-size: 8pt; color: #666;">1.000 €/Monat</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section" style="margin-top: 6mm;">
+            <h2 class="section-title">Nächster Schritt</h2>
+            <p>Wenn das für dich passt: Kurze Rückmeldung, welche Option (2 oder 3 Posts) für dich am meisten Sinn macht. Dann schicke ich dir den Vertrag und wir starten mit dem Onboarding.</p>
+        </div>
+        
+        <div class="footer">
+            Melchior · LinkedIn Content Partnership · Seite 2/2
+        </div>
+    </div>
+
+
+</body></html>
